@@ -1,0 +1,162 @@
+================================================================================
+                    ROTEIRO COMPLETO DE APRESENTAÇÃO
+                    SISTEMA DE GESTÃO DE FILMES
+================================================================================
+
+DURAÇÃO TOTAL: 15-20 minutos
+ESTRUTURA: 3 Partes conforme requisitos do trabalho
+
+================================================================================
+                            INTRODUÇÃO (2 minutos)
+================================================================================
+
+FALAR: "Vou apresentar o Sistema de Gestão de Filmes implementado em C,
+que atende aos requisitos das 3 partes do trabalho:
+
+PARTE 1: Estruturas e Operações Básicas
+PARTE 2: Ordenação Externa (Filmes)  
+PARTE 3: Tabelas Hash (Filmes)
+
+O sistema trabalha com memória secundária (disco) conforme especificado,
+usando arquivos .dat para persistência dos dados."
+
+================================================================================
+                            PARTE 1: ESTRUTURAS E OPERAÇÕES (5-6 minutos)
+================================================================================
+
+FALAR: "A Parte 1 implementa as estruturas básicas e operações CRUD."
+
+DEMONSTRAÇÃO:
+
+1. ESTRUTURAS DE DADOS:
+   - Opção 1: Adicionar Funcionário
+   - Opção 6: Adicionar Filme  
+   - Opção 11: Criar Locação
+   - Explicar: "Cada entidade tem identificador único"
+
+2. BASES DESORDENADAS:
+   - Opção 5: Gerar Funcionários Aleatórios (Base Desordenada)
+   - Opção 10: Gerar Filmes Aleatórios (Base Desordenada)
+   - Opção 18: Gerar Locações Aleatórias (Base Desordenada)
+   - Explicar: "Cria bases desordenadas para testar algoritmos"
+
+3. BUSCA SEQUENCIAL E BINÁRIA:
+   - Opção 2: Remover Funcionário (usa busca sequencial)
+   - Opção 7: Remover Filme (usa busca sequencial)
+   - Explicar: "Busca sequencial O(n) e binária O(log n) implementadas"
+
+4. ORDENAÇÃO EM DISCO:
+   - Opção 4: Ordenar Funcionários por Código (Bubble Sort)
+   - Opção 9: Ordenar Filmes por Código (Bubble Sort)
+   - Opção 16: Ordenar Locações por Data (Bubble Sort)
+   - Explicar: "Bubble Sort O(n²) implementado em disco"
+
+5. INTERAÇÕES ENTRE ENTIDADES:
+   - Opção 11: Criar Locação (relaciona funcionário e filme)
+   - Opção 14: Locações por Funcionário
+   - Opção 15: Locações por Filme
+   - Explicar: "Sistema de relacionamentos entre entidades"
+
+================================================================================
+                            PARTE 2: ORDENAÇÃO EXTERNA (5-7 minutos)
+================================================================================
+
+[SEGUIR ROTEIRO DETALHADO DO ARQUIVO: roteiro_apresentacao_parte2.txt]
+
+RESUMO:
+1. Gerar base desordenada (opção 10)
+2. Seleção por Substituição (opção 19)
+3. Árvore de Vencedores (opção 21)
+4. Comparação com método simples (opção 9)
+5. Mostrar logs e relatórios
+
+================================================================================
+                            PARTE 3: TABELAS HASH (3-4 minutos)
+================================================================================
+
+FALAR: "A Parte 3 implementa tabelas hash para busca rápida de filmes."
+
+DEMONSTRAÇÃO:
+
+1. INICIALIZAÇÃO:
+   - Opção 24: Inicializar Tabela Hash
+   - Explicar: "Cria estrutura hash com encadeamento exterior"
+
+2. OPERAÇÕES HASH:
+   - Opção 26: Inserir Filme no Hash
+   - Opção 25: Buscar Filme por Código (Hash)
+   - Opção 27: Remover Filme do Hash
+   - Explicar: "Operações O(1) em média vs O(n) busca sequencial"
+
+3. VISUALIZAÇÃO:
+   - Opção 28: Imprimir Tabela Hash
+   - Mostrar estrutura da tabela
+   - Explicar: "Encadeamento exterior para resolver colisões"
+
+VANTAGENS:
+- Busca O(1) vs O(n) sequencial
+- Eficiência para grandes volumes
+- Persistência em memória secundária
+
+================================================================================
+                            CONCLUSÃO E DESTAQUES (2-3 minutos)
+================================================================================
+
+FALAR: "O sistema implementa todos os requisitos solicitados:
+
+TÉCNICAS IMPLEMENTADAS:
+✅ Estruturas de dados com identificadores únicos
+✅ Busca sequencial e binária em todos os módulos
+✅ Ordenação em disco (Bubble Sort)
+✅ Ordenação externa (Seleção por Substituição + Árvore de Vencedores)
+✅ Tabelas hash com encadeamento exterior
+✅ Operações de interação entre entidades
+
+CARACTERÍSTICAS TÉCNICAS:
+✅ Memória secundária (disco) para persistência
+✅ Algoritmos eficientes para grandes volumes
+✅ Logs e relatórios de performance
+✅ Geração de dados aleatórios para testes
+✅ Interface de menu organizada por partes
+
+O sistema demonstra conhecimento em:
+- Estruturas de dados
+- Algoritmos de busca e ordenação
+- Gerenciamento de arquivos
+- Otimização de memória
+- Persistência de dados"
+
+================================================================================
+                            PERGUNTAS FREQUENTES
+================================================================================
+
+PERGUNTA: "Por que usar memória secundária?"
+RESPOSTA: "Conforme especificado nos materiais, memória secundária é permanente
+e permite armazenar grandes volumes. RAM é volátil e limitada."
+
+PERGUNTA: "Qual a diferença entre os métodos de ordenação?"
+RESPOSTA: "Bubble Sort: O(n²) para arquivos pequenos.
+Ordenação externa: O(n log n) para arquivos grandes que não cabem na RAM."
+
+PERGUNTA: "Como funciona a tabela hash?"
+RESPOSTA: "Usa função hash para mapear códigos em posições da tabela.
+Encadeamento exterior resolve colisões. Busca O(1) vs O(n) sequencial."
+
+PERGUNTA: "O sistema é escalável?"
+RESPOSTA: "Sim, ordenação externa e hash permitem trabalhar com
+arquivos maiores que a memória RAM disponível."
+
+================================================================================
+                            DICAS FINAIS
+================================================================================
+
+✅ PRATICAR O FLUXO ANTES DA APRESENTAÇÃO
+✅ TER OS ARQUIVOS DE LOG ABERTOS
+✅ EXPLICAR CADA AÇÃO ANTES DE EXECUTAR
+✅ DESTACAR AS VANTAGENS DE CADA MÉTODO
+✅ MOSTRAR RESULTADOS VISUAIS NA TELA
+✅ COMPARAR COMPLEXIDADES DOS ALGORITMOS
+✅ MENCIONAR CONFORMIDADE COM OS REQUISITOS
+✅ DESTACAR USO DE MEMÓRIA SECUNDÁRIA
+
+================================================================================

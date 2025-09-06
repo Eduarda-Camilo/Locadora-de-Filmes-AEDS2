@@ -1,0 +1,177 @@
+================================================================================
+                    ROTEIRO DE APRESENTAÇÃO - PARTE 2
+                    ORDENAÇÃO EXTERNA (FILMES)
+================================================================================
+
+DURAÇÃO TOTAL: 5-7 minutos
+OBJETIVO: Demonstrar métodos de ordenação externa implementados
+
+================================================================================
+                            PREPARAÇÃO INICIAL
+================================================================================
+
+ANTES DE COMEÇAR:
+1. Abrir o programa: .\gestaoFilmes.exe
+2. Ter o arquivo log_ordenacao_relatorio.txt aberto (para mostrar logs)
+3. Explicar: "Vou demonstrar os métodos de ordenação externa implementados"
+
+================================================================================
+                            PASSO 1: PREPARAÇÃO (1 minuto)
+================================================================================
+
+FALAR: "Primeiro, vou gerar uma base desordenada para testar os métodos."
+
+AÇÃO:
+- Opção 10: Gerar Filmes Aleatórios (Base Desordenada)
+- Digitar: 50 (ou quantidade que preferir)
+- Aguardar: "50 filmes aleatórios gerados com sucesso!"
+
+FALAR: "Agora vou mostrar que a base está desordenada."
+
+AÇÃO:
+- Opção 8: Listar Filmes
+- Mostrar alguns filmes na tela
+- Explicar: "Como podem ver, os filmes estão desordenados por código"
+
+================================================================================
+                            PASSO 2: SELEÇÃO POR SUBSTITUIÇÃO (2 minutos)
+================================================================================
+
+FALAR: "Agora vou demonstrar o primeiro método: Seleção por Substituição.
+Este método divide o arquivo em partições menores e ordenadas."
+
+AÇÃO:
+- Opção 19: Gerar Partições Ordenadas (Seleção por Substituição)
+- Aguardar: "X partições geradas com sucesso!"
+
+EXPLICAR: "O método leu o arquivo desordenado e criou X partições ordenadas.
+Cada partição contém filmes ordenados por código."
+
+FALAR: "Vou mostrar as partições geradas."
+
+AÇÃO:
+- Opção 20: Imprimir Partições Geradas
+- Digitar: X (número de partições geradas)
+- Mostrar as partições na tela
+
+EXPLICAR: "Como podem ver, cada partição está ordenada internamente,
+mas as partições entre si não estão ordenadas."
+
+================================================================================
+                            PASSO 3: ÁRVORE DE VENCEDORES (2 minutos)
+================================================================================
+
+FALAR: "Agora vou demonstrar o segundo método: Árvore de Vencedores.
+Este método intercala as partições ordenadas em um arquivo final ordenado."
+
+AÇÃO:
+- Opção 21: Intercalar Partições (Árvore de Vencedores)
+- Digitar: X (número de partições)
+- Aguardar: "Arquivo filmes_ordenado.dat gerado com sucesso!"
+
+EXPLICAR: "O método comparou os primeiros elementos de cada partição
+e escolheu sempre o menor, criando um arquivo final completamente ordenado."
+
+FALAR: "Vou mostrar o resultado final ordenado."
+
+AÇÃO:
+- Opção 22: Listar Filmes Ordenados (arquivo final)
+- Mostrar os filmes ordenados na tela
+
+EXPLICAR: "Agora todos os filmes estão ordenados por código,
+do menor para o maior."
+
+================================================================================
+                            PASSO 4: COMPARAÇÃO COM MÉTODO SIMPLES (1 minuto)
+================================================================================
+
+FALAR: "Para comparar, vou demonstrar a diferença com o método simples de ordenação."
+
+AÇÃO:
+- Opção 10: Gerar Filmes Aleatórios (Base Desordenada)
+- Digitar: 50 (mesma quantidade)
+- Aguardar: "50 filmes aleatórios gerados com sucesso!"
+
+FALAR: "Agora vou ordenar usando o método simples (Bubble Sort)."
+
+AÇÃO:
+- Opção 9: Ordenar Filmes por Código (Bubble Sort)
+- Aguardar: "Filmes ordenados por código!"
+
+EXPLICAR: "O Bubble Sort ordena o arquivo inteiro diretamente,
+mas só funciona bem com arquivos pequenos que cabem na memória."
+
+================================================================================
+                            PASSO 5: MOSTRAR LOGS E RELATÓRIOS (1 minuto)
+================================================================================
+
+FALAR: "Vou mostrar os logs gerados durante o processo."
+
+AÇÃO:
+- Abrir arquivo: log_ordenacao_relatorio.txt
+- Mostrar o conteúdo do log
+
+EXPLICAR: "O log mostra:
+- Quantas partições foram geradas
+- Tempo de execução
+- Processo de intercalação
+- Confirmação de sucesso"
+
+================================================================================
+                            CONCLUSÃO E VANTAGENS
+================================================================================
+
+FALAR: "Para resumir, implementei dois métodos de ordenação externa:
+
+1. SELEÇÃO POR SUBSTITUIÇÃO:
+   - Divide arquivo grande em partições menores
+   - Cada partição é ordenada na memória
+   - Economiza memória RAM
+
+2. ÁRVORE DE VENCEDORES:
+   - Intercala partições de forma otimizada
+   - Compara elementos de forma eficiente
+   - Gera arquivo final ordenado
+
+VANTAGENS DA ORDENAÇÃO EXTERNA:
+- Funciona com arquivos maiores que a RAM
+- Economiza memória principal
+- Algoritmos otimizados para grandes volumes
+- Persistência em memória secundária"
+
+================================================================================
+                            POSSÍVEIS PERGUNTAS DA PROFESSORA
+================================================================================
+
+PERGUNTA: "Por que usar ordenação externa?"
+RESPOSTA: "Para arquivos maiores que cabem na memória RAM. A ordenação externa 
+divide o problema em partes menores, permitindo ordenar arquivos de qualquer tamanho."
+
+PERGUNTA: "Qual a diferença entre seleção por substituição e árvore de vencedores?"
+RESPOSTA: "Seleção por substituição cria as partições ordenadas. 
+Árvore de vencedores intercala essas partições de forma otimizada, 
+comparando elementos de forma eficiente."
+
+PERGUNTA: "Como você garante que a base está desordenada?"
+RESPOSTA: "Uso a opção 10 para gerar filmes aleatórios, que cria uma base 
+desordenada. Sempre posso gerar uma nova base para testar os métodos."
+
+PERGUNTA: "Qual a complexidade dos algoritmos?"
+RESPOSTA: "Seleção por substituição: O(n log n) no pior caso.
+Árvore de vencedores: O(n log k) onde k é o número de partições.
+Ambos são mais eficientes que Bubble Sort O(n²) para grandes volumes."
+
+================================================================================
+                            DICAS IMPORTANTES
+================================================================================
+
+✅ SEMPRE EXPLICAR O QUE ESTÁ FAZENDO
+✅ MOSTRAR OS RESULTADOS NA TELA
+✅ DESTACAR AS DIFERENÇAS ENTRE OS MÉTODOS
+✅ MENCIONAR AS VANTAGENS DA ORDENAÇÃO EXTERNA
+✅ MOSTRAR OS LOGS GERADOS
+✅ COMPARAR COM MÉTODO SIMPLES
+✅ FALAR SOBRE ECONOMIA DE MEMÓRIA
+✅ DESTACAR PERSISTÊNCIA EM MEMÓRIA SECUNDÁRIA
+
+================================================================================

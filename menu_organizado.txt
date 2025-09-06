@@ -1,0 +1,111 @@
+================================================================================
+                    SISTEMA DE GESTÃO DE FILMES - MENU ORGANIZADO
+================================================================================
+
+--- PARTE 1: ESTRUTURAS E OPERAÇÕES BÁSICAS ---
+
+FUNCIONÁRIOS:
+1. Adicionar Funcionário
+2. Remover Funcionário  
+3. Listar Funcionários
+4. Ordenar Funcionários por Código (Bubble Sort)
+5. Gerar Funcionários Aleatórios (Base Desordenada)
+
+FILMES:
+6. Adicionar Filme
+7. Remover Filme
+8. Listar Filmes
+9. Ordenar Filmes por Código (Bubble Sort)
+10. Gerar Filmes Aleatórios (Base Desordenada)
+
+LOCAÇÕES:
+11. Criar Locação
+12. Finalizar Locação
+13. Listar Todas as Locações
+14. Locações por Funcionário
+15. Locações por Filme
+16. Ordenar Locações por Data (Bubble Sort)
+17. Ordenar Locações por Código Funcionário e Filme (Bubble Sort)
+18. Gerar Locações Aleatórias (Base Desordenada)
+
+--- PARTE 2: ORDENAÇÃO EXTERNA (FILMES) ---
+19. Gerar Partições Ordenadas (Seleção por Substituição)
+20. Imprimir Partições Geradas
+21. Intercalar Partições (Árvore de Vencedores)
+22. Listar Filmes Ordenados (arquivo final)
+23. Ordenar Filmes por Seleção por Substituição
+
+--- PARTE 3: TABELAS HASH (FILMES) ---
+24. Inicializar Tabela Hash
+25. Buscar Filme por Código (Hash)
+26. Inserir Filme no Hash
+27. Remover Filme do Hash
+28. Imprimir Tabela Hash
+
+0. Sair
+
+================================================================================
+                            MAPEAMENTO DOS REQUISITOS
+================================================================================
+
+PARTE 1 - ESTRUTURAS E OPERAÇÕES BÁSICAS:
+✓ Estruturas para entidades (Funcionários, Filmes, Locações) - OPÇÕES 1-18
+✓ Bases de dados desordenadas com identificadores únicos - OPÇÕES 1,6,11
+✓ Busca sequencial e binária - Implementado internamente
+✓ Método de ordenação em disco (Bubble Sort) - OPÇÕES 4,9,16,17
+✓ Operações de interação entre entidades - OPÇÕES 11,12,14,15
+
+PARTE 2 - ORDENAÇÃO EXTERNA (FILMES):
+✓ Seleção por Substituição - OPÇÕES 19,23
+✓ Árvore de Vencedores - OPÇÕES 21,22
+✓ Testes com diferentes tamanhos + Logs + Relatório - OPÇÕES 19-23
+
+PARTE 3 - TABELAS HASH (FILMES):
+✓ Tabelas Hash com buscar, inserir e remover - OPÇÕES 24-28
+
+================================================================================
+                            FLUXO SUGERIDO PARA APRESENTAÇÃO
+================================================================================
+
+DEMONSTRAÇÃO PARTE 1 (Estruturas e Operações Básicas):
+1. Mostrar estruturas de dados (opções 1,6,11)
+2. Demonstrar busca sequencial vs binária (opções 2,7,12)
+3. Mostrar ordenação em disco (opções 4,9,16,17)
+4. Demonstrar interações entre entidades (opções 11,12,14,15)
+
+DEMONSTRAÇÃO PARTE 2 (Ordenação Externa):
+1. Explicar ordenação externa (opção 19)
+2. Demonstrar seleção por substituição (opção 19)
+3. Mostrar árvore de vencedores (opção 21)
+4. Apresentar logs e relatórios (opções 20,22,23)
+
+DEMONSTRAÇÃO PARTE 3 (Tabelas Hash):
+1. Explicar tabelas hash (opção 24)
+2. Demonstrar operações hash (opções 25,26,27)
+3. Mostrar eficiência vs busca sequencial (opção 28)
+
+================================================================================
+                            FUNCIONALIDADES TÉCNICAS IMPLEMENTADAS
+================================================================================
+
+ALGORITMOS DE BUSCA:
+- Busca Sequencial: O(n) - Implementado em todos os módulos
+- Busca Binária: O(log n) - Implementado em todos os módulos
+
+ALGORITMOS DE ORDENAÇÃO:
+- Bubble Sort: O(n²) - Implementado em todos os módulos (opções 4, 9, 16, 17)
+- Seleção por Substituição: Para ordenação externa (opções 19, 23)
+- Árvore de Vencedores: Para intercalação ótima (opções 21, 22)
+
+ESTRUTURAS DE DADOS:
+- Funcionário: {codigo, nome, idade}
+- Filme: {codigo, titulo, diretor, ano, genero, codigo_funcionario}
+- Locação: {codigo_funcionario, codigo_filme, data_inicio, data_fim, status}
+
+TÉCNICAS AVANÇADAS:
+- Tabela Hash com encadeamento exterior
+- Ordenação externa com partições
+- Intercalação ótima com árvore de vencedores
+- Geração de dados aleatórios para testes
+
+================================================================================
